@@ -9,7 +9,7 @@ Version:	0.9.12
 Release:	1
 License:	GPLv2+
 Group:		Development/Other
-Url:		https://www.code-wizards.com/projects/libfaketime/
+Url:		https://github.com/wolfcw/libfaketime
 Source0:	https://github.com/wolfcw/libfaketime/archive/v%{version}.tar.gz
 # dropped (no longer applies): Patch1:		faketime-0.9.6-comparison-nonnull-parameter-a-true.patch
 Requires:	%{libname} = %{EVRD}
